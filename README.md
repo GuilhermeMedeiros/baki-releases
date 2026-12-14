@@ -14,6 +14,12 @@ Baixe o arquivo `Baki-<versão>.zip` mais recente em [**Releases**](../../releas
 - O Baki não se atualiza sozinho: para atualizar, baixe o zip novo e troque a pasta antiga. / Baki does not update itself: to update, download the new zip and replace the old folder.
 - Em versões `0.x` o programa ainda está em desenvolvimento. / `0.x` versions are still under development.
 
+## Licença / License
+
+O Baki é **grátis** (inclusive para técnicos que cobram pelo serviço), tem **código fechado** e a **doação é opcional** (donationware). Pode redistribuir só o `.zip` original, sem alterações. Não há engenharia reversa nem venda do programa, e não há garantia: confira sempre o backup antes de formatar. O texto completo vai dentro de cada zip (`LICENSE.pt-BR.txt` e `LICENSE.en.txt`).
+
+*Baki is **free** (including for technicians who charge for their service), **closed source**, and **donations are optional** (donationware). You may redistribute only the original `.zip`, unmodified. No reverse engineering or reselling, and no warranty: always verify the backup before reformatting. The full text ships inside every zip (`LICENSE.pt-BR.txt` and `LICENSE.en.txt`).*
+
 ## Sobre este repositório / About this repository
 
 Este repositório só guarda os downloads (as *Releases*) e este texto, não o código do programa. As versões são publicadas automaticamente pelo CI do projeto a cada marco concluído.
