@@ -20,6 +20,8 @@ O Baki é **grátis** (inclusive para técnicos que cobram pelo serviço), tem *
 
 *Baki is **free** (including for technicians who charge for their service), **closed source**, and **donations are optional** (donationware). You may redistribute only the original `.zip`, unmodified. No reverse engineering or reselling, and no warranty: always verify the backup before reformatting. The full text ships inside every zip (`LICENSE.pt-BR.txt` and `LICENSE.en.txt`).*
 
+O Baki é donationware: se quiser apoiar, veja a página [**Apoie o Baki**](APOIE.md) (Pix). / *If you want to support Baki, see [**Support Baki**](APOIE.md) (Pix).*
+
 ## Sobre este repositório / About this repository
 
 Este repositório só guarda os downloads (as *Releases*) e este texto, não o código do programa. As versões são publicadas automaticamente pelo CI do projeto a cada marco concluído.
